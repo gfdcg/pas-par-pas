@@ -1,0 +1,6 @@
+Starting connection test...
+Module imported successfully.
+FATAL: connectToDb is not a function
+Starting connection test...
+Module imported successfully.
+SUCCESS: Connected to DB.
